@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learnify | Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="site-header">
+            <div class="logo">Learnify</div>
+            <p>Learn today. Build your tomorrow.</p>
+        </header>
+
+        <nav class="navigation">
+            <a href="index.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="registration.html">Registration</a>
+        </nav>
+
+        <div class="page-layout">
+            <main class="main-content">
+                <h1>Student Registration</h1>
+                <p>Fill in the form below to register your interest in a Learnify course. Fields marked with * are required.</p>
+
+                <form action="#" method="get">
+                    <fieldset>
+                        <legend>Personal Information</legend>
+
+                        <label for="student-name">Full name *</label>
+                        <input type="text" id="student-name" name="student_name" placeholder="Enter your full name" required>
+
+                        <label for="email">Email address *</label>
+                        <input type="email" id="email" name="email" placeholder="example@email.com" required>
+
+                        <label for="phone">Phone number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+
+                        <p class="form-label">Gender *</p>
+                        <div class="choice">
+                            <input type="radio" id="male" name="gender" value="Male" required>
+                            <label for="male">Male</label>
+                            <input type="radio" id="female" name="gender" value="Female">
+                            <label for="female">Female</label>
+                            <input type="radio" id="prefer-not" name="gender" value="Prefer not to say">
+                            <label for="prefer-not">Prefer not to say</label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Course Information</legend>
+
+                        <label for="course">Select a course *</label>
+                        <select id="course" name="course" required>
+                            <option value="">-- Choose a course --</option>
+                            <option value="Web Development">Web Development</option>
+                            <option value="Graphic Design">Graphic Design</option>
+                            <option value="Programming Basics">Programming Basics</option>
+                            <option value="Digital Marketing">Digital Marketing</option>
+                        </select>
+
+                        <p class="form-label">Preferred learning method</p>
+                        <div class="choice">
+                            <input type="checkbox" id="live" name="learning_method" value="Live classes">
+                            <label for="live">Live online classes</label>
+                            <input type="checkbox" id="recorded" name="learning_method" value="Recorded lessons">
+                            <label for="recorded">Recorded lessons</label>
+                        </div>
+
+                        <label for="message">Why do you want to join?</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Write a short message here"></textarea>
+                    </fieldset>
+
+                    <div class="form-buttons">
+                        <button type="submit">Submit Registration</button>
+                        <button type="reset" class="reset-button">Reset Form</button>
+                    </div>
+                </form>
+            </main>
+
+            <aside class="sidebar">
+                <h2>Before registering</h2>
+                <ol>
+                    <li>Read the course details.</li>
+                    <li>Check the schedule and fee.</li>
+                    <li>Enter correct contact details.</li>
+                </ol>
+                <p>For questions, email info@learnify.example.</p>
+            </aside>
+        </div>
+
+        <footer class="site-footer">
+            <p>© 2026 Learnify Online Learning Platform</p>
+            <p>Contact: info@learnify.example</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,244 @@
+/* External CSS: main styling shared by all three pages. */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f5f8;
+    color: #263442;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 20px auto;
+    background-color: white;
+    border: 1px solid #d5dde5;
+}
+
+.site-header {
+    background-color: #174a72;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.site-header p {
+    margin: 4px 0 0;
+}
+
+.navigation {
+    background-color: #103650;
+    padding: 12px;
+    text-align: center;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    display: inline-block;
+}
+
+.navigation a:hover {
+    background-color: #2878b8;
+}
+
+.page-layout {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.main-content {
+    flex: 3;
+    min-width: 0;
+}
+
+.sidebar {
+    flex: 1;
+    background-color: #edf3f7;
+    border: 1px solid #d5dde5;
+    padding: 15px;
+}
+
+h1, h2 {
+    color: #174a72;
+}
+
+h1 {
+    margin-top: 0;
+}
+
+a {
+    color: #1769a6;
+}
+
+.hero-image {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border: 3px solid #d5dde5;
+    margin: 10px 0;
+}
+
+.course-card {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    border: 1px solid #d5dde5;
+    padding: 12px;
+    margin: 15px 0;
+}
+
+.course-card img {
+    width: 150px;
+    height: 105px;
+    object-fit: cover;
+}
+
+.course-card h2 {
+    margin-top: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+td, th {
+    border: 1px solid #9aabb9;
+    padding: 10px;
+}
+
+td {
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background-color: #f0f5f8;
+}
+
+.small-note {
+    font-size: 13px;
+    color: #596875;
+}
+
+.button-link, button {
+    display: inline-block;
+    background-color: #1769a6;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    text-decoration: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+form {
+    margin-top: 20px;
+}
+
+fieldset {
+    border: 1px solid #aebdca;
+    padding: 15px;
+    margin-bottom: 18px;
+}
+
+legend {
+    color: #174a72;
+    font-weight: bold;
+    padding: 0 7px;
+}
+
+label, .form-label {
+    display: block;
+    font-weight: bold;
+    margin: 10px 0 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #9aabb9;
+    border-radius: 4px;
+    font: inherit;
+}
+
+.choice {
+    margin: 8px 0;
+}
+
+.choice input {
+    margin-left: 8px;
+}
+
+.choice label {
+    display: inline;
+    font-weight: normal;
+    margin-right: 12px;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.reset-button {
+    background-color: #667784;
+}
+
+.site-footer {
+    background-color: #103650;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+
+.site-footer p {
+    margin: 4px;
+}
+
+@media (max-width: 700px) {
+    .page-layout {
+        flex-direction: column;
+    }
+
+    .navigation a {
+        padding: 8px;
+    }
+
+    .course-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .course-card img {
+        width: 100%;
+        height: 180px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    td, th {
+        padding: 6px;
+    }
+}
